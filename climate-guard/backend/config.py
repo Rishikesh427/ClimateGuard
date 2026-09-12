@@ -12,10 +12,10 @@ class Settings(BaseSettings):
     maptiler_key: str = ""
     firststreet_api_key: str = ""
     nasa_firms_key: str = ""
-    app_env: str = "development"
-    miami_bbox_south: float = 25.5
-    miami_bbox_north: float = 25.9
-    miami_bbox_west: float = -80.5
-    miami_bbox_east: float = -80.1
+    app_env: str = "production"
+    miami_bbox_south: float = 25.3
+    miami_bbox_north: float = 26.1
+    miami_bbox_west: float = -80.7
+    miami_bbox_east: float = -79.9
 
 settings = Settings()
