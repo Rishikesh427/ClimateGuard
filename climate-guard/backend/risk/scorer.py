@@ -9,11 +9,11 @@ from backend.geo.geocode import geocode_address, is_in_miami_zone
 from backend.models.risk import PropertyInfo
 
 WEIGHTS = {
-    "flood":   0.30,
+    "flood":   0.35,
     "fire":    0.25,
     "wind":    0.20,
-    "heat":    0.15,
-    "seismic": 0.10,
+    "heat":    0.12,
+    "seismic": 0.08,
 }
 
 def compute_composite(hazards: dict[str, HazardDetail]) -> int:
